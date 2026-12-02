@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faidi Koussay — Élève-ingénieur en informatique | ERP, BI & Data</title>
+  <meta name="description"
+    content="Portfolio de Faidi Koussay, élève-ingénieur en informatique à ESPRIT spécialisé en ERP, Business Intelligence, Data Management, ETL et Machine Learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Accueil Faidi Koussay">
+        <span class="brand-mark">FK</span>
+        <span class="brand-text">Faidi Koussay</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#hero" class="nav-item active" data-section="hero">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+          </svg>
+          <span data-i18n="nav.home">Accueil</span>
+        </a>
+        <a href="#profil" class="nav-item" data-section="profil">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+          <span data-i18n="nav.profile">Profil</span>
+        </a>
+        <a href="#experiences" class="nav-item" data-section="experiences">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20 6h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-10-2h4v2h-4V4z"/>
+          </svg>
+          <span data-i18n="nav.experiences">Expériences</span>
+        </a>
+        <a href="#projets" class="nav-item" data-section="projets">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+          <span data-i18n="nav.projects">Projets</span>
+        </a>
+        <a href="#competences" class="nav-item" data-section="competences">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="4" y="10" width="4" height="10" rx="1"></rect>
+            <rect x="10" y="5" width="4" height="15" rx="1"></rect>
+            <rect x="16" y="13" width="4" height="7" rx="1"></rect>
+          </svg>
+          <span data-i18n="nav.skills">Compétences</span>
+        </a>
+        <a href="#certifications" class="nav-item" data-section="certifications">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="9" r="5.5"></circle>
+            <path d="M8.5 14 7 21l5-2.5L17 21l-1.5-7"></path>
+          </svg>
+          <span data-i18n="nav.certifications">Certifications</span>
+        </a>
+        <a href="#contact" class="nav-item" data-section="contact">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="m3 7 9 6 9-6"></path>
+          </svg>
+          <span data-i18n="nav.contact">Contact</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language" title="FR / EN">
+          <span class="lang-opt" data-lang-opt="fr">FR</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang-opt="en">EN</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer de thème" title="Changer de thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Me contacter</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Ouvrir le menu"
+          aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.badge">Élève-ingénieur en informatique · ESPRIT (ERP &amp; BI)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Faidi <span class="gradient-text">Koussay</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n-html="hero.subtitle">
+            Spécialisé en <strong>ERP, Business Intelligence &amp; Data Management</strong>.
+            Je conçois des architectures ETL, Data Warehouses, tableaux de bord décisionnels et solutions IA pour
+            transformer les données en leviers stratégiques.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span data-i18n="hero.location">Ben Arous, Tunisie</span>
+            </span>
+            <a href="mailto:koussay.faidi@esprit.tn" class="meta-pill meta-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              koussay.faidi@esprit.tn
+            </a>
+            <a href="tel:+21620447713" class="meta-pill meta-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              +216 20 44 77 13
+            </a>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projets" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Découvrir mes projets</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#experiences" class="btn btn-secondary" data-i18n="hero.ctaExp">Parcours &amp; Expériences</a>
+          </div>
+        </div>
+
+        <aside class="hero-card glass-card" aria-label="Aperçu du profil">
+          <div class="terminal-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="hero-profile-row">
+            <div class="avatar-ring">
+              <img
+                src="pdfs/1792968409225.jpg"
+                alt="Photo de profil de Faidi Koussay"
+                class="profile-avatar"
+              />
+            </div>
+            <div class="hero-profile-info">
+              <strong>Faidi Koussay</strong>
+              <span data-i18n="card.role">Élève-ingénieur · ERP, BI &amp; Data</span>
+              <span class="hero-profile-loc" data-i18n="card.loc">ESPRIT · Ben Arous, Tunisie</span>
+            </div>
+          </div>
+          <div class="kpi-grid">
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+              <defs>
+                <linearGradient id="kpiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#22d3ee" />
+                  <stop offset="100%" stop-color="#6366f1" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="kpi-item">
+              <svg class="kpi-icon" viewBox="0 0 24 24" fill="url(#kpiGrad)" aria-hidden="true">
+                <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16c0 2.21 3.13 4 7 4s7-1.79 7-4v-3.82l-7 3.82-7-3.82z"/>
+              </svg>
+              <div class="kpi-content">
+                <span class="kpi-label" data-i18n="kpi.specialtyLabel">Spécialité</span>
+                <span class="kpi-value">ERP &amp; BI</span>
+                <span class="kpi-sub" data-i18n="kpi.specialtySub">ESPRIT (2022–Présent)</span>
+              </div>
+            </div>
+            <div class="kpi-item">
+              <svg class="kpi-icon" viewBox="0 0 24 24" fill="none" stroke="url(#kpiGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="12" r="1.5" fill="url(#kpiGrad)"></circle>
+                <path d="M19 5l-5.5 5.5"></path>
+                <path d="M16 5h3v3"></path>
+              </svg>
+              <div class="kpi-content">
+                <span class="kpi-label" data-i18n="kpi.goalLabel">Objectif</span>
+                <span class="kpi-value" data-i18n="kpi.goalValue">Data Mgmt</span>
+                <span class="kpi-sub" data-i18n="kpi.goalSub">Ingénierie &amp; Analyse</span>
+              </div>
+            </div>
+            <div class="kpi-item">
+              <svg class="kpi-icon" viewBox="0 0 24 24" fill="url(#kpiGrad)" aria-hidden="true">
+                <path d="M12 2 2 7v2h20V7L12 2zM4 11v7h3v-7H4zm6.5 0v7h3v-7h-3zM17 11v7h3v-7h-3zM2 20v2h20v-2H2z"/>
+              </svg>
+              <div class="kpi-content">
+                <span class="kpi-label" data-i18n="kpi.expLabel">Expérience Clé</span>
+                <span class="kpi-value">Attijari Bank</span>
+                <span class="kpi-sub" data-i18n="kpi.expSub">BI, ETL &amp; Réseau</span>
+              </div>
+            </div>
+            <div class="kpi-item">
+              <svg class="kpi-icon" viewBox="0 0 24 24" fill="url(#kpiGrad)" aria-hidden="true">
+                <path d="M19 4h-2V3a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v1H5a1 1 0 0 0-1 1v3c0 2.21 1.79 4 4 4h.28A5.99 5.99 0 0 0 11 14.92V18H8v2h8v-2h-3v-3.08A5.99 5.99 0 0 0 15.72 12H16c2.21 0 4-1.79 4-4V5a1 1 0 0 0-1-1zM6 8V6h1v4c-.55 0-1-.45-1-1v-1zm12 0c0 .55-.45 1-1 1V6h1v2z"/>
+              </svg>
+              <div class="kpi-content">
+                <span class="kpi-label" data-i18n="kpi.awardsLabel">Distinctions</span>
+                <span class="kpi-value" data-i18n="kpi.awardsValue">3 Distinctions</span>
+                <span class="kpi-sub" data-i18n="kpi.awardsSub">Maratech, Agentic &amp; Bal</span>
+              </div>
+            </div>
+          </div>
+          <div class="stack-marquee">
+            <span>Power BI</span>
+            <span>DAX</span>
+            <span>ETL / Talend</span>
+            <span>Data Warehouse</span>
+            <span>Python</span>
+            <span>Docker</span>
+            <span>Ansible</span>
+            <span>SQL Server</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Profil, Formation & Langues -->
+    <section class="section" id="profil">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="profile.eyebrow">À propos</span>
+          <h2 class="section-title" data-i18n="profile.title">Profil &amp; Formation</h2>
+        </div>
+
+        <div class="profile-grid">
+          <article class="glass-card profile-bio">
+            <h3 data-i18n="profile.bioTitle">Business Intelligence, Data Engineering &amp; Data Science</h3>
+            <p data-i18n-html="profile.bioP1">
+              Étudiant en cycle ingénieur en informatique, spécialité <strong>ERP-BI</strong> à <strong>ESPRIT</strong>, passionné par la <strong>Business Intelligence, le Data Engineering et la Data Science</strong>. J’ai développé des compétences en conception de solutions décisionnelles, intégration et traitement des données (ETL), modélisation de Data Warehouses et développement de modèles de Machine Learning.
+            </p>
+            <p data-i18n-html="profile.bioP2">
+              Mes expériences chez <strong>Attijari Bank</strong> m’ont permis de mettre en pratique ces compétences à travers des projets concrets alliant infrastructure informatique, automatisation et analyse de données. Curieux, rigoureux et doté d’un bon esprit d’équipe, je souhaite approfondir mon expertise dans la conception de solutions intelligentes et orientées données.
+            </p>
+          </article>
+
+          <div class="profile-side">
+            <article class="glass-card">
+              <h3 data-i18n="edu.title">Formation</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <span class="edu-date" data-i18n="edu.item1Date">2022 – Présent</span>
+                  <h4 data-i18n="edu.item1Title">Cycle ingénieur en informatique – Option ERP-BI</h4>
+                  <p data-i18n="edu.item1Desc">ESPRIT — École Supérieure Privée d’Ingénierie et de Technologies</p>
+                </div>
+                <div class="edu-item">
+                  <span class="edu-date">2021 – 2022</span>
+                  <h4 data-i18n="edu.item2Title">Baccalauréat en mathématiques</h4>
+                  <p data-i18n="edu.item2Desc">Formation scientifique fondamentale</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="glass-card">
+              <h3 data-i18n="lang.title">Langues</h3>
+              <div class="lang-list">
+                <div class="lang-item">
+                  <div class="lang-head">
+                    <span data-i18n="lang.ar">Arabe</span>
+                    <span class="lang-level" data-i18n="lang.arLevel">Langue maternelle</span>
+                  </div>
+                  <div class="lang-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-head">
+                    <span data-i18n="lang.fr">Français</span>
+                    <div class="lang-meta">
+                      <span class="lang-level">B2 (TCF)</span>
+                      <button
+                        type="button"
+                        class="lang-pdf-btn"
+                        data-pdf="pdfs/Attestation TCF Tout public.pdf"
+                        data-pdf-title="Attestation TCF — Français B2"
+                        data-i18n="lang.pdfBtn"
+                        data-i18n-pdf-title="lang.frPdfTitle"
+                      >
+                        Attestation PDF
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lang-bar"><span style="width: 80%"></span></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-head">
+                    <span data-i18n="lang.en">Anglais</span>
+                    <div class="lang-meta">
+                      <span class="lang-level">B2</span>
+                      <button
+                        type="button"
+                        class="lang-pdf-btn"
+                        data-pdf="pdfs/B2Anglais.pdf"
+                        data-pdf-title="Attestation Anglais B2"
+                        data-i18n="lang.pdfBtn"
+                        data-i18n-pdf-title="lang.enPdfTitle"
+                      >
+                        Attestation PDF
+                      </button>
+                    </div>
+                  </div>
+                  <div class="lang-bar"><span style="width: 80%"></span></div>
+                </div>
+                <div class="lang-item">
+                  <div class="lang-head">
+                    <span data-i18n="lang.de">Allemand</span>
+                    <span class="lang-level">A2</span>
+                  </div>
+                  <div class="lang-bar"><span style="width: 45%"></span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expériences Professionnelles -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="exp.eyebrow">Parcours</span>
+          <h2 class="section-title" data-i18n="exp.title">Expériences Professionnelles</h2>
+        </div>
+
+        <div class="timeline" id="experiencesTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Distinctions & Engagement Associatif -->
+    <section class="section" id="distinctions">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="awards.eyebrow">Reconnaissance &amp; Leadership</span>
+          <h2 class="section-title" data-i18n="awards.title">Distinctions &amp; Engagement Associatif</h2>
+        </div>
+
+        <div class="awards-layout">
+          <div class="awards-col">
+            <article class="glass-card award-card award-highlight">
+              <div class="award-top">
+                <span class="award-badge" data-i18n="awards.tiliBadge">1er Prix · Maratech Hackathon</span>
+                <span class="award-date">01/12/2025</span>
+              </div>
+              <h3 data-i18n="awards.tiliTitle">Projet gagnant — Plateforme de gestion interne TILI</h3>
+              <p data-i18n="awards.tiliDesc">
+                Conception en 42 heures en équipe d’une plateforme web intelligente pour le Tunisia Inclusive Labor
+                Institute (TILI) : gestion documentaire, suivi des projets et des tâches, gestion des réunions, gestion
+                des rôles, historique des versions, tableau de bord et traçabilité.
+              </p>
+              <p class="award-extra" data-i18n="awards.tiliExtra">
+                Accessibilité avancée : navigation par gestes, assistant vocal multilingue et chatbot basé sur l’IA.
+              </p>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag" data-i18n="awards.tiliTagAi">API d’IA</span>
+                <span class="tag" data-i18n="awards.tiliTagVoice">Reconnaissance vocale &amp; gestuelle</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/koussayFaidi2003/TILI.git" target="_blank" rel="noopener noreferrer"
+                  class="github-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span data-i18n="common.viewGithub">Voir sur GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="glass-card award-card award-highlight">
+              <div class="award-top">
+                <span class="award-badge" data-i18n="awards.dalilaBadge">TOP 6 · Agentic Hackathon ESPRIT</span>
+                <span class="award-date">2026</span>
+              </div>
+              <h3 data-i18n="awards.dalilaTitle">Dalila — Agent IA de l'Agence Foncière Industrielle (AFI)</h3>
+              <p data-i18n="awards.dalilaDesc">
+                Agent IA multilingue au service des investisseurs (8 langues dont le tunisien en lettres arabes et
+                arabizi, français, anglais, arabe standard, algérien, libyen, allemand, turc), à l'écrit comme à la voix
+                (Whisper STT, gTTS, Web Speech API). Il recherche et compare les lots industriels, oriente vers les 8
+                services de l'AFI, prépare les demandes d'acquisition et apprend de manière autonome sous contrôle.
+              </p>
+              <p class="award-extra" data-i18n="awards.dalilaExtra">
+                Zéro hallucination : tous les prix, superficies et disponibilités proviennent directement de la base AFI
+                (SQLite, ontologie OWL 2 / RDF / SPARQL, recherche sémantique) avec carte interactive Leaflet (50 zones,
+                contours KML, recherche par rayon) et intégration API HTTP Laravel.
+              </p>
+              <div class="tag-row">
+                <span class="tag">FastAPI</span>
+                <span class="tag">Groq / Gemini / Ollama</span>
+                <span class="tag">OWL 2 / SPARQL</span>
+                <span class="tag">Whisper &amp; gTTS</span>
+                <span class="tag">Leaflet &amp; KML</span>
+                <span class="tag">SQLite</span>
+                <span class="tag" data-i18n="awards.dalilaTagLaravel">API Laravel</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/koussayFaidi2003/Agentic.git" target="_blank" rel="noopener noreferrer"
+                  class="github-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span data-i18n="common.viewGithub">Voir sur GitHub</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="glass-card award-card">
+              <div class="award-top">
+                <span class="award-badge" data-i18n="awards.balBadge">Sélection Officielle</span>
+                <span class="award-date">01/04/2026</span>
+              </div>
+              <h3 data-i18n="awards.balTitle">Bal de Projet d’ESPRIT</h3>
+              <p data-i18n="awards.balDesc">
+                Sélectionné en reconnaissance de la qualité technique et du caractère innovant du projet.
+              </p>
+            </article>
+          </div>
+
+          <aside class="glass-card assoc-card">
+            <h3 data-i18n="assoc.title">Engagement associatif</h3>
+            <div class="assoc-list">
+              <div class="assoc-item">
+                <span class="assoc-date" data-i18n="assoc.date1">2025 – Présent</span>
+                <h4>Inceptum Junior Enterprise</h4>
+                <p data-i18n="assoc.role1">Responsable du département projets</p>
+              </div>
+              <div class="assoc-item">
+                <span class="assoc-date">2024</span>
+                <h4>Inceptum Junior Enterprise</h4>
+                <p data-i18n="assoc.role2">Responsable communication</p>
+              </div>
+              <div class="assoc-item">
+                <span class="assoc-date">2023</span>
+                <h4>ESPRIT FUTURA</h4>
+                <p data-i18n="assoc.role3">Assistant à l’organisation des événements</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets Académiques -->
+    <section class="section" id="projets">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="projects.eyebrow">Réalisations</span>
+            <h2 class="section-title" data-i18n="projects.title">Projets Académiques &amp; Techniques</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrer les projets">
+            <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter.all">Tous</button>
+            <button class="filter-btn" data-filter="bi" type="button" data-i18n="filter.bi">BI &amp; Data</button>
+            <button class="filter-btn" data-filter="ai" type="button" data-i18n="filter.ai">IA &amp; ML</button>
+            <button class="filter-btn" data-filter="web" type="button" data-i18n="filter.web">Web &amp; Mobile</button>
+            <button class="filter-btn" data-filter="sys" type="button" data-i18n="filter.sys">Systèmes &amp; Desktop</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Compétences Techniques -->
+    <section class="section" id="competences">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">Stack Technique</span>
+          <h2 class="section-title" data-i18n="skills.title">Compétences Techniques</h2>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="certs.eyebrow">Accréditations</span>
+          <h2 class="section-title" data-i18n="certs.title">Certifications</h2>
+        </div>
+
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="glass-card contact-card">
+          <div class="contact-info">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">Travaillons ensemble</span>
+            <h2 data-i18n="contact.title">Contactez-moi</h2>
+            <p data-i18n-html="contact.desc">
+              À la recherche d’opportunités en <strong>Data Management, Business Intelligence, Data Engineering</strong>
+              ou d’un stage/projet innovant.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div>
+                  <span class="method-label" data-i18n="contact.emailLabel">Email</span>
+                  <a href="mailto:koussay.faidi@esprit.tn">koussay.faidi@esprit.tn</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="koussay.faidi@esprit.tn" data-i18n="common.copy">Copier</button>
+              </div>
+              <div class="contact-method">
+                <div>
+                  <span class="method-label" data-i18n="contact.phoneLabel">Téléphone</span>
+                  <a href="tel:+21620447713">+216 20 44 77 13</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="+216 20 44 77 13" data-i18n="common.copy">Copier</button>
+              </div>
+              <div class="contact-method">
+                <div>
+                  <span class="method-label" data-i18n="contact.locLabel">Localisation</span>
+                  <span data-i18n="hero.location">Ben Arous, Tunisie</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="senderName" data-i18n="form.name">Nom complet</label>
+              <input id="senderName" name="name" type="text" placeholder="Votre nom" data-i18n-placeholder="form.namePh" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail" data-i18n="form.email">Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="vous@exemple.com" data-i18n-placeholder="form.emailPh" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage" data-i18n="form.message">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Votre message..." data-i18n-placeholder="form.messagePh" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">Envoyer via client mail</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> <span data-i18n="footer.copy">Faidi Koussay — Élève-ingénieur en informatique (ERP &amp; BI).</span></p>
+      <a href="#hero" class="back-top" data-i18n="footer.top">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <div class="pdf-modal" id="pdfModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="pdfModalTitle">
+    <div class="pdf-modal-backdrop" data-close-pdf></div>
+    <div class="pdf-modal-dialog glass-card">
+      <div class="pdf-modal-header">
+        <h3 id="pdfModalTitle">Rapport de stage</h3>
+        <div class="pdf-modal-actions">
+          <a id="pdfOpenTab" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="modal.open">
+            Ouvrir / Télécharger
+          </a>
+          <button type="button" class="icon-btn" id="pdfCloseBtn" aria-label="Fermer l'aperçu PDF">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <iframe id="pdfFrame" title="Aperçu du rapport de stage PDF"></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
